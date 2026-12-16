@@ -6,7 +6,7 @@ export default function HomePage() {
         <p>Explore and enjoy your Next.js learning journey.</p>
       </main>
       <footer>
-        <p>&copy; {new Date().getFullYear()} Next.js Learning</p>
+        <p>&copy;  Next.js Learning</p>
       </footer>
     </>
   );
